@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio - Frontend Developer & UI/UX Designer">
+<title>ALBAR — Frontend Developer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">ALBAR.</a>
+  <ul class="nav-links">
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#education">Pendidikan</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Proyek</a></li>
+    <li><a href="#contact">Kontak</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#about" class="mob-link">Tentang</a>
+  <a href="#education" class="mob-link">Pendidikan</a>
+  <a href="#skills" class="mob-link">Skills</a>
+  <a href="#projects" class="mob-link">Proyek</a>
+  <a href="#contact" class="mob-link">Kontak</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <canvas id="particles-canvas"></canvas>
+  <div class="hero-eyebrow">— Available for work &amp; collaboration</div>
+  <h1 class="hero-name">AL<span>BAR</span></h1>
+  <p class="hero-tagline"><span id="typed-text"></span><span class="cursor-blink"></span></p>
+  <p class="hero-desc">Membangun pengalaman digital yang bersih, cepat, dan terasa hidup — dari baris kode pertama sampai pixel terakhir.</p>
+  <a href="#projects" class="hero-cta">Lihat Proyek Saya</a>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- ABOUT -->
+<div class="section-wrapper">
+<section id="about">
+  <div class="section-label">01 — Tentang Saya</div>
+  <h2 class="section-title">SIAPA<br>SAYA</h2>
+  <div class="about-grid reveal">
+    <div class="about-photo-wrap">
+    <div class="about-photo">
+  <img src="img/profil.jpeg" alt="Foto Profil Albar">
+    </div>
+    </div>
+    <div class="about-info">
+      <p class="about-bio">
+        Saya <strong>MUHAMMAD ALBAR RAYA HAMA</strong> adalah <strong>Frontend Developer &amp; UI/UX Designer</strong> yang passionate dalam menciptakan antarmuka yang tidak hanya terlihat baik, tapi juga berfungsi dengan sempurna. Saya percaya bahwa kode yang bersih dan desain yang thoughtful adalah dua sisi dari koin yang sama.
+        <br><br>
+        Saat ini belajar di <strong>MAKN Ende jurusan PPLG</strong>, saya terus mengasah kemampuan di bidang pengembangan web dan game. Saya menikmati proses memecahkan masalah kompleks menjadi solusi yang elegan dan intuitif.
+      </p>
+      <div class="about-details">
+        <div class="about-detail reveal reveal-delay-1">
+          <div class="about-detail-label">Nama</div>
+          <div class="about-detail-value">Albar Raya</div>
+        </div>
+        <div class="about-detail reveal reveal-delay-2">
+          <div class="about-detail-label">Lokasi</div>
+          <div class="about-detail-value">ADONARA, NTT, Indonesia</div>
+        </div>
+        <div class="about-detail reveal reveal-delay-3">
+          <div class="about-detail-label">Status</div>
+          <div class="about-detail-value">Siswa Kelas XI PPLG</div>
+        </div>
+        <div class="about-detail reveal reveal-delay-4">
+          <div class="about-detail-label">Email</div>
+          <div class="about-detail-value">rayaway19@gmail.com</div>
+        </div>
+        <div class="about-detail reveal reveal-delay-1">
+          <div class="about-detail-label">Focus</div>
+          <div class="about-detail-value">Web &amp; Game Dev</div>
+        </div>
+        <div class="about-detail reveal reveal-delay-2">
+          <div class="about-detail-label">Hobi</div>
+          <div class="about-detail-value">eFootball · Islamic History</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- EDUCATION -->
+<div id="education">
+  <div class="section-inner" style="padding-top: clamp(5rem,10vw,9rem); padding-bottom: clamp(5rem,10vw,9rem);">
+    <div class="section-label">02 — Riwayat</div>
+    <h2 class="section-title">PENDIDIKAN</h2>
+    <div class="edu-timeline">
+      <div class="edu-card reveal" data-num="01">
+        <span class="edu-icon">🏫</span>
+        <div class="edu-year">2015 — 2021</div>
+        <div class="edu-degree">Sekolah Dasar</div>
+        <div class="edu-school">SDI TIKATUKANG — Tikatukang, NTT</div>
+      </div>
+      <div class="edu-card reveal reveal-delay-1" data-num="02">
+        <span class="edu-icon">📚</span>
+        <div class="edu-year">2021 — 2024</div>
+        <div class="edu-degree">Sekolah Menengah Pertama</div>
+        <div class="edu-school">SMPN SATAP TIKATUKANG — Tikatukang, NTT</div>
+      </div>
+      <div class="edu-card reveal reveal-delay-2" data-num="03">
+        <span class="edu-icon">💻</span>
+        <div class="edu-year">2024 — Sekarang</div>
+        <div class="edu-degree">PPLG — Kelas XI</div>
+        <div class="edu-school">MAKN Ende · Software &amp; Game Dev</div>
+      </div>
+      <div class="edu-card reveal reveal-delay-3" data-num="04">
+        <span class="edu-icon">🎯</span>
+        <div class="edu-year">2027 — Target</div>
+        <div class="edu-degree">PENDIDIKAN AGAMA ISLAM</div>
+        <div class="edu-school">Universitas — Planned</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div class="section-wrapper">
+<section id="skills">
+  <div class="section-label">03 — Kemampuan</div>
+  <h2 class="section-title">SKILLS</h2>
+  <div class="skills-grid">
+    <div class="skill-item reveal" data-pct="90">
+      <div class="skill-header"><span class="skill-name">HTML / CSS</span><span class="skill-pct">90%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:90%"></div></div>
+      <div class="skill-dots"></div>
+    </div>
+    <div class="skill-item reveal reveal-delay-1" data-pct="78">
+      <div class="skill-header"><span class="skill-name">JavaScript</span><span class="skill-pct">90%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:78%"></div></div>
+      <div class="skill-dots"></div>
+    </div>
+    <div class="skill-item reveal reveal-delay-2" data-pct="72">
+      <div class="skill-header"><span class="skill-name">PHP / MySQL</span><span class="skill-pct">87%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:72%"></div></div>
+      <div class="skill-dots"></div>
+    </div>
+    <div class="skill-item reveal" data-pct="68">
+      <div class="skill-header"><span class="skill-name">Java (OOP)</span><span class="skill-pct">85%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:68%"></div></div>
+      <div class="skill-dots"></div>
+    </div>
+    <div class="skill-item reveal reveal-delay-1" data-pct="80">
+      <div class="skill-header"><span class="skill-name">Database Design</span><span class="skill-pct">89%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:80%"></div></div>
+      <div class="skill-dots"></div>
+    </div>
+    <div class="skill-item reveal reveal-delay-2" data-pct="75">
+      <div class="skill-header"><span class="skill-name">UI/UX Design</span><span class="skill-pct">89%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:75%"></div></div>
+      <div class="skill-dots"></div>
+    </div>
+    <div class="skill-item reveal" data-pct="65">
+      <div class="skill-header"><span class="skill-name">Figma</span><span class="skill-pct">90%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:65%"></div></div>
+      <div class="skill-dots"></div>
+    </div>
+    <div class="skill-item reveal reveal-delay-1" data-pct="70">
+      <div class="skill-header"><span class="skill-name">Git / GitHub</span><span class="skill-pct">87%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:70%"></div></div>
+      <div class="skill-dots"></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- PROJECTS -->
+<div class="section-wrapper">
+<section id="projects">
+  <div class="section-label">04 — Portofolio</div>
+  <h2 class="section-title">PROYEK</h2>
+  <div class="projects-grid">
+
+   <div class="project-card reveal" data-cat="web">
+      <div class="project-thumb">
+        <img src="img/portof.png" alt="Portfolio_Wordpress" class="project-img">
+      </div>
+      <div class="project-body">
+        <div class="project-title">Portfolio by Wordpress</div>
+        <p class="project-desc">Website portfolio profesional yang dibangun dengan WordPress, mengoptimalkan kustomisasi tema dan performa responsif untuk branding personal yang kuat.</p>
+        <div class="project-tags">
+          <span class="project-tag">WORDPRESS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal reveal-delay-1" data-cat="web">
+      <div class="project-thumb">
+        <img src="img/ruangseduh.jpg" alt="ruangseduh" class="project-img">
+      </div>
+      <div class="project-body">
+        <div class="project-title">Ruang Seduh 1</div>
+        <p class="project-desc">Platform manajemen kedai kopi berbasis web untuk mencatat transaksi dan inventaris secara real-time dengan integrasi database MySQL.</p>
+        <div class="project-tags">
+          <span class="project-tag">HTML-CSS</span>
+          <span class="project-tag">PHP</span>
+          <span class="project-tag">MYSQL</span>
+          <span class="project-tag">JS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal reveal-delay-2" data-cat="uiux">
+      <div class="project-thumb">
+        <img src="img/ruangseduhh.jpg" alt="Ruang Seduh 2" class="project-img">
+      </div>
+      <div class="project-body">
+        <div class="project-title">Ruang Seduh 2</div>
+        <p class="project-desc">Pengembangan lanjut antarmuka pengguna (UI/UX) Ruang Seduh dengan fokus pada pengalaman pengguna yang lebih intuitif dan navigasi yang seamless.</p>
+        <div class="project-tags">
+          <span class="project-tag">HTML-CSS</span>
+          <span class="project-tag">JS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal" data-cat="web">
+      <div class="project-thumb">
+        <img src="img/undangan nikah.png" alt="Undangan Nikah " class="project-img">
+      </div>
+      <div class="project-body">
+        <div class="project-title">Undangan Nikah by WordPress</div>
+        <p class="project-desc">Solusi undangan digital berbasis CMS WordPress yang interaktif, dilengkapi dengan fitur RSVP online dan integrasi Google Maps.</p>
+        <div class="project-tags">
+          <span class="project-tag">WordPress</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal reveal-delay-1" data-cat="mobile">
+      <div class="project-thumb">
+        <img src="img/perpustakaan digital.png" alt="Dashboard perpustakaan" class="project-img">
+      </div>
+      <div class="project-body">
+        <div class="project-title">Dashboard Perpustakaan</div>
+        <p class="project-desc">Sistem manajemen perpustakaan digital untuk memantau sirkulasi buku, data anggota, dan laporan ketersediaan koleksi secara efisien.</p>
+        <div class="project-tags">
+          <span class="project-tag">HTML/CSS</span>
+          <span class="project-tag">JS</span>
+          <span class="project-tag">PHP</span>
+          <span class="project-tag">MYSQL</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal reveal-delay-2" data-cat="uiux">
+      <div class="project-thumb">
+        <img src="img/inventori obat.png" alt="Inventori Obat" class="project-img">
+      </div>
+      <div class="project-body">
+        <div class="project-title">Inventori Obat</div>
+        <p class="project-desc">Aplikasi manajemen stok obat-obatan untuk apotek atau klinik, mencakup fitur pengingat stok menipis dan pencatatan tanggal kedaluwarsa.</p>
+        <div class="project-tags">
+          <span class="project-tag">HTML/CSS</span>
+          <span class="project-tag">JS</span>
+          <span class="project-tag">PHP</span>
+          <span class="project-tag">MYSQL</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal reveal-delay-2" data-cat="uiux">
+      <div class="project-thumb">
+        <img src="img/aldy barbershop.png" alt="aldy-barbershop" class="project-img">
+      </div>
+      <div class="project-body">
+        <div class="project-title">Aldy Barbershop</div>
+        <p class="project-desc">Sistem informasi booking layanan barbershop online yang memudahkan pelanggan menjadwalkan kunjungan dan memilih barber favorit.</p>
+        <div class="project-tags">
+          <span class="project-tag">HTML/CSS</span>
+          <span class="project-tag">JS</span>
+          <span class="project-tag">PHP</span>
+          <span class="project-tag">BOOTSTRAP</span>
+          <span class="project-tag">MYSQL</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+</div>
+
+<!-- CONTACT -->
+<div id="contact">
+  <div class="section-inner" style="padding-top: clamp(5rem,10vw,9rem); padding-bottom: clamp(5rem,10vw,9rem);">
+    <div class="section-label">05 — Kontak</div>
+    <div class="contact-grid">
+      <div class="contact-left reveal">
+        <div class="contact-hello">SAY<br><span>HELLO.</span></div>
+        <p class="contact-text">Punya proyek menarik atau ingin berkolaborasi? Jangan ragu untuk menghubungi saya. Saya selalu terbuka untuk diskusi, peluang baru, dan koneksi baru.</p>
+        <div class="social-links">
+          <a href="mailto:rayaway19@gmail.com" class="social-link">
+            <span>✉</span> rayaway19@gmail.com
+            <span class="social-link-arrow">↗</span>
+          </a>
+          <a href="https://github.com/rayaway19-cloud" class="social-link">
+            <span>⌥</span> GitHub — @rayaway19-cloud
+            <span class="social-link-arrow">↗</span>
+          </a>
+          <a href="https://www.instagram.com/rayapplg/
+" class="social-link">
+            <span>▶</span> Instagram — @rayapplg
+            <span class="social-link-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-right reveal reveal-delay-2">
+        <form class="contact-form" action="https://formspree.io/f/maqabdlw" method="POST">
+          <div class="form-group">
+            <label class="form-label" for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Nama kamu..." required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="email@kamu.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Pesan</label>
+            <textarea id="message" name="message" class="form-control" rows="5" placeholder="Halo Albar, saya ingin..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Kirim Pesan →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-copy">© 2026 <span>Albar</span> — PPLG · MAKN Ende</p>
+  <p class="footer-copy">Dibuat dengan <span>↑ dedication</span></p>
+</footer>
+
+<!-- BACK TO TOP -->
+<a href="#hero" id="back-top" aria-label="Back to top">↑</a>
+
+<!-- JAVASCRIPT -->
+<script>
+// ===== CURSOR =====
+const cursor = document.getElementById('cursor');
+const ring = document.getElementById('cursor-ring');
+let mx = -100, my = -100, rx = -100, ry = -100;
+
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+
+function animateCursor() {
+  cursor.style.left = mx + 'px';
+  cursor.style.top = my + 'px';
+  rx += (mx - rx) * 0.12;
+  ry += (my - ry) * 0.12;
+  ring.style.left = rx + 'px';
+  ring.style.top = ry + 'px';
+  requestAnimationFrame(animateCursor);
+}
+animateCursor();
+
+document.querySelectorAll('a, button, .skill-item, .project-card, .filter-btn').forEach(el => {
+  el.addEventListener('mouseenter', () => document.body.classList.add('cursor-expand'));
+  el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-expand'));
+});
+
+// ===== PARTICLES =====
+const canvas = document.getElementById('particles-canvas');
+const ctx = canvas.getContext('2d');
+let particles = [];
+
+function resizeCanvas() {
+  canvas.width = canvas.offsetWidth;
+  canvas.height = canvas.offsetHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+class Particle {
+  constructor() { this.reset(); }
+  reset() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 1.5 + 0.3;
+    this.speedX = (Math.random() - 0.5) * 0.3;
+    this.speedY = (Math.random() - 0.5) * 0.3;
+    this.opacity = Math.random() * 0.4 + 0.1;
+    this.life = 0;
+    this.maxLife = Math.random() * 300 + 200;
+  }
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    this.life++;
+    if (this.life > this.maxLife || this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) this.reset();
+  }
+  draw() {
+    const fade = this.life < 40 ? this.life / 40 : this.life > this.maxLife - 40 ? (this.maxLife - this.life) / 40 : 1;
+    ctx.globalAlpha = this.opacity * fade;
+    ctx.fillStyle = '#ffffff';
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fill();
+  }
+}
+
+for (let i = 0; i < 70; i++) particles.push(new Particle());
+
+function animateParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => { p.update(); p.draw(); });
+  ctx.globalAlpha = 1;
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+// ===== TYPING ANIMATION =====
+const phrases = ['Frontend Developer', 'UI/UX Designer', 'Game Enthusiast', 'PPLG Student', 'MAKN Student'];
+let pIdx = 0, cIdx = 0, deleting = false;
+const typedEl = document.getElementById('typed-text');
+
+function typeWriter() {
+  const phrase = phrases[pIdx];
+  if (!deleting) {
+    typedEl.textContent = phrase.slice(0, ++cIdx);
+    if (cIdx === phrase.length) { deleting = true; setTimeout(typeWriter, 1800); return; }
+  } else {
+    typedEl.textContent = phrase.slice(0, --cIdx);
+    if (cIdx === 0) { deleting = false; pIdx = (pIdx + 1) % phrases.length; }
+  }
+  setTimeout(typeWriter, deleting ? 60 : 90);
+}
+setTimeout(typeWriter, 1500);
+
+// ===== NAVBAR SCROLL =====
+const nav = document.getElementById('navbar');
+const backTop = document.getElementById('back-top');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+  backTop.classList.toggle('visible', window.scrollY > 400);
+});
+
+// ===== HAMBURGER =====
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+document.querySelectorAll('.mob-link').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+
+// ===== INTERSECTION OBSERVER (reveal + skills) =====
+const revealEls = document.querySelectorAll('.reveal');
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
+}, { threshold: 0.12 });
+revealEls.forEach(el => revealObs.observe(el));
+
+// Skill bars
+const skillItems = document.querySelectorAll('.skill-item');
+skillItems.forEach(item => {
+  // Generate dots
+  const pct = parseInt(item.getAttribute('data-pct'));
+  const dotsEl = item.querySelector('.skill-dots');
+  const filled = Math.round(pct / 10);
+  for (let i = 0; i < 10; i++) {
+    const dot = document.createElement('div');
+    dot.className = 'skill-dot' + (i < filled ? ' filled' : '');
+    dotsEl.appendChild(dot);
+  }
+});
+
+const skillObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const bar = e.target.querySelector('.skill-bar-fill');
+      if (bar) { setTimeout(() => bar.classList.add('animated'), 200); }
+      skillObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+skillItems.forEach(item => skillObs.observe(item));
+
+// ===== PROJECT FILTER =====
+const filterBtns = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.getAttribute('data-filter');
+    projectCards.forEach(card => {
+      const cat = card.getAttribute('data-cat');
+      const hidden = filter !== 'all' && cat !== filter;
+      card.setAttribute('data-hidden', hidden);
+      card.style.display = hidden ? 'none' : '';
+    });
+  });
+});
+
+// ===== SMOOTH FORM =====
+document.querySelector('.contact-form').addEventListener('submit', function(e) {
+  const btn = this.querySelector('.form-submit');
+  btn.textContent = 'Mengirim...';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.textContent = 'Terkirim ✓';
+    btn.style.background = '#2a2a2a';
+    btn.style.color = '#888';
+  }, 1500);
+});
+</script>
+</body>
+</html>
